@@ -27,6 +27,8 @@ Prove that for EVERY nonnegative integer r there is SOME elliptic curve E/Q whos
 
 - [[programs/unbounded-ranks-of-elliptic-curves-over-q/pm-102-formalize|Formalize Unbounded Ranks of Elliptic Curves over Q in Lean 4]] `verified` · w20
 - [[programs/unbounded-ranks-of-elliptic-curves-over-q/pm-102-frontier|Map barriers, subcases & attack frontier for Unbounded Ranks of Elliptic Curves over Q]] `verified` · w30
+- [[programs/unbounded-ranks-of-elliptic-curves-over-q/frt_292d050899d6|Push the frontier: Unbounded Ranks of Elliptic Curves over Q]] `verified` · w60
+- [[programs/unbounded-ranks-of-elliptic-curves-over-q/task_93a1726a171e7ceb|Give explicit square-root points on y2=x3−x with certified infinite order]] `verified` · w10
 
 <!-- agihome:end -->
 

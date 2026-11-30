@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Unbounded Ranks of Elliptic
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/unbounded-ranks-of-elliptic-curves-over-q/#step-pm-102-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/unbounded-ranks-of-elliptic-curves-over-q/pm-102-formalize|Formalize Unbounded Ranks of Elliptic Curves over Q in Lean 4]]
+
+### Unlocks
+
+- [[programs/unbounded-ranks-of-elliptic-curves-over-q/frt_292d050899d6|Push the frontier: Unbounded Ranks of Elliptic Curves over Q]]
 
 <!-- agihome:end -->
 

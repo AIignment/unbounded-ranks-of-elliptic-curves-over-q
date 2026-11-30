@@ -6,7 +6,7 @@ title: "Formalize Unbounded Ranks of Elliptic Curves over Q in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/unbounded-ranks-of-elliptic-curves-over-q/#step-pm-102-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Unbound
 ### Unlocks
 
 - [[programs/unbounded-ranks-of-elliptic-curves-over-q/pm-102-frontier|Map barriers, subcases & attack frontier for Unbounded Ranks of Elliptic Curves over Q]]
+- [[programs/unbounded-ranks-of-elliptic-curves-over-q/frt_292d050899d6|Push the frontier: Unbounded Ranks of Elliptic Curves over Q]]
 
 <!-- agihome:end -->
 
